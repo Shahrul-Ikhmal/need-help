@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="font-awesome.css">
+</head>
+<body>
+    <div id="scoreboard-container" style="display: none;">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo-title">SERVER NAME LOG</div>
+            <div class="server-info">
+                <span><i class="fa-solid fa-users"></i> <span id="player-count">0/0</span></span>
+                <span><i class="fa-solid fa-network-wired"></i> <span id="player-ping">0</span>ms</span>
+                <span><i class="fa-solid fa-id-card"></i> ID: <span id="player-id">0</span></span>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <!-- On-Duty Job Rows -->
+        <div class="job-list">
+    <div class="job-card" id="job-police">
+        <i class="fa-solid fa-shield-halved job-icon"></i>
+        <div class="job-name">Los Santos Police</div>
+        <div class="job-count-text" id="count-police">0 Active</div>
+    </div>
+    <div class="job-card" id="job-ambulance">
+        <i class="fa-solid fa-kit-medical job-icon"></i>
+        <div class="job-name">Medical Services</div>
+        <div class="job-count-text" id="count-ambulance">0 Active</div>
+    </div>
+    <div class="job-card" id="job-mechanic">
+        <i class="fa-solid fa-wrench job-icon"></i>
+        <div class="job-name">Auto Mechanics</div>
+        <div class="job-count-text" id="count-mechanic">0 Active</div>
+    </div>
+</div>
+
+        <div class="divider"></div>
+
+        <!-- NEW: Grid List for Player Names and IDs -->
+        <div class="player-grid-title"><i class="fa-solid fa-list-ol"></i> Connected Citizens</div>
+        <div id="player-grid-list">
+            <!-- Dynamic elements will be inserted here by JavaScript -->
+        </div>
+
+        <div class="footer-hint">Press <span class="highlight">ESC</span> to exit menu overlay</div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

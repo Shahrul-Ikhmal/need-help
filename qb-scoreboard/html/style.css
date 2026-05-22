@@ -1,0 +1,79 @@
+#scoreboard-container {
+    width: 550px;
+    background: rgba(10, 12, 18, 0.98) !important; /* Forces a solid, clear dark background */
+    border: 2px solid rgba(46, 204, 113, 0.4);      /* Adds a sharp neon green frame edge */
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.9);        /* Creates a thick drop shadow separation */
+    color: #ffffff !important;                      /* Guarantees clear white text layers */
+}
+
+/* Brighten header text tags */
+.logo-title {
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #2ecc71 !important; /* Bright neon green header title text */
+    text-shadow: 1px 1px 2px #000;
+}
+
+.player-grid-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff !important; /* Makes the citizen section header pure white */
+    margin-bottom: 12px;
+}
+
+/* High contrast row blocks */
+.player-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.08) !important; /* Noticeable card block tint */
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.player-row .p-id {
+    background: #2ecc71;
+    color: #141821;
+    font-weight: bold;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 11px;
+    margin-right: 8px;
+}
+
+.player-row .p-name {
+    flex-grow: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Cuts off super long names with "..." */
+}
+
+.player-row .p-ping {
+    color: #636e72;
+    font-size: 11px;
+}
+
+.job-count-text {
+    font-size: 13px;
+    font-weight: 700;
+    background: rgba(46, 204, 113, 0.2); /* Soft green background tint */
+    color: #2ecc71;                      /* Bright green text */
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(46, 204, 113, 0.3);
+}
+
+/* Style configuration when a job has 0 workers clocked on duty */
+.job-count-text.offline {
+    background: rgba(231, 76, 60, 0.15); /* Soft red tint */
+    color: #e74c3c;                      /* Clear red text */
+    border: 1px solid rgba(231, 76, 60, 0.25);
+}
+
